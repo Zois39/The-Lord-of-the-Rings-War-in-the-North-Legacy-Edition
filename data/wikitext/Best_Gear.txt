@@ -466,6 +466,8 @@ Can be found on legendary Barrow Downs as random loot or bought from the checkpo
 * Mithrill Upgrades: (6) w/2 slot covered, (7) w/1 slot covered and 8 with 2 free slots.
 
 Obtainable as a random drop during the Nordinbad Siege map. It can be found via the following sources: standard chests located on both sides of the Nordinbad gate; drops from Ologs during the fourth wave of enemies; and drops from the Beornid commander during the fifth and final wave. I haven't verified this yet, but I believe other enemies might drop it with a very low probability; I will update this information. Only on Legendary mode.
+
+Additionally can be dropped from the Carn dûm captain boss in Urgost's lair (confirmed only on legacy).
 [[File:Lorien Vambraces.png|thumb]]
 
 === Lorien Vambraces - Brazales de Lórien ===
@@ -483,7 +485,7 @@ Obtainable as a random drop from guild chests on the Barrow-downs map, as an ite
 * Armor: 140 / Armadura: 140
 * Elfstone Slots: +2 / Ranuras de piedra élfica: +2
 * Mithrill Upgrades: (6) w/2 slot covered, (7) w/1 slot covered and 8 with 2 free slots.
-Obtainable as a random drop in the Ettenmoors, Gundabad, and Mirkwood maps—from mobs, standard chests, and guild chests, as well as from Saenathra. Only in Heroic (low probability) and Legendary mode.
+Obtainable as a random drop in Fornost, the Ettenmoors, Gundabad, and Mirkwood maps—from mobs, standard chests, and guild chests, as well as from Saenathra. Only in Heroic (low probability) and Legendary mode.
 
 === Moria Silver Vambraces ===
 
@@ -545,6 +547,8 @@ Supposedly a random loot from the Fire-hammer Troll, and Agandaur on Carn-dûm f
 * Mithrill Upgrades: (6) w/2 slot covered, (7) w /1 slot covered and 8 with 2 free slots.
 
 Random loot in the Ettermoors, Gundabad, and Urgost's Lair maps. Found in standard and guild chests, as well as on in-game mobs. Also in Shops as random item. Only on Legendary Mode.
+
+Edit: The above is seemingly not true for the legacy edition. The only confirmed drop source (for this user) after ~100 galar shop resets at different points in the story, and circa 50 resets of most gilded chests in the Ettermoors, Gundabad, and Urgost's lair, is from the trolls and commander boss during the siege of Nordinbad.
 [[File:Commander´s Greaves.png|thumb]]
 
 === Commander´s Greaves - Grebas de comandante ===

@@ -315,7 +315,7 @@
   "value": 10848,
   "slots": 2,
   "mithril": "Mithrill Upgrades: (6) w/2 slot covered, (7) w/1 slot covered and 8 with 2 free slots.",
-  "source": "Obtainable as a random drop during the Nordinbad Siege map. It can be found via the following sources: standard chests located on both sides of the Nordinbad gate; drops from Ologs during the fourth wave of enemies; and drops from the Beornid commander during the fifth and final wave. I haven't veri",
+  "source": "Additionally can be dropped from the Carn dûm captain boss in Urgost's lair (confirmed only on legacy).",
   "local_image": "assets/images/best/Carnen_Gauntlets.png"
  },
  {
@@ -333,7 +333,7 @@
   "value": 4491,
   "slots": 2,
   "mithril": "Mithrill Upgrades: (6) w/2 slot covered, (7) w/1 slot covered and 8 with 2 free slots.",
-  "source": "Obtainable as a random drop in the Ettenmoors, Gundabad, and Mirkwood maps—from mobs, standard chests, and guild chests, as well as from Saenathra. Only in Heroic (low probability) and Legendary mode.",
+  "source": "Obtainable as a random drop in Fornost, the Ettenmoors, Gundabad, and Mirkwood maps—from mobs, standard chests, and guild chests, as well as from Saenathra. Only in Heroic (low probability) and Legendary mode.",
   "local_image": "assets/images/best/Stalker_s_Gauntlets.png"
  },
  {
@@ -393,7 +393,7 @@
   "value": 69423,
   "slots": 2,
   "mithril": "Mithrill Upgrades: (6) w/2 slot covered, (7) w /1 slot covered and 8 with 2 free slots.",
-  "source": "Random loot in the Ettermoors, Gundabad, and Urgost's Lair maps. Found in standard and guild chests, as well as on in-game mobs. Also in Shops as random item. Only on Legendary Mode.",
+  "source": "Edit: The above is seemingly not true for the legacy edition. The only confirmed drop source (for this user) after ~100 galar shop resets at different points in the story, and circa 50 resets of most gilded chests in the Ettermoors, Gundabad, and Urgost's lair, is from the trolls and commander boss ",
   "local_image": "assets/images/best/Lebennin_Greaves.png"
  },
  {
